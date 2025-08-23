@@ -1,0 +1,1 @@
+https://striking-champion-479723ba09.strapiapp.com/documentation#/Landingpage
